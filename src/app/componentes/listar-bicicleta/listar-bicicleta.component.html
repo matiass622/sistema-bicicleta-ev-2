@@ -1,0 +1,38 @@
+<div class="container mt-4">
+  <div class="card">
+    <div class="card-body">
+      <h2>Listado de bicicletas</h2>
+
+      <div *ngIf="error" class="alert alert-danger mt-3">{{ error }}</div>
+
+      <table class="table table-striped mt-3" *ngIf="bicicletas.length > 0; else sinDatos">
+        <thead class="table-dark">
+          <tr>
+            <th>RUT</th>
+            <th>Nombre</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Color</th>
+            <th>Estacionamiento</th>
+            <th>Fecha Registro</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let b of bicicletas">
+            <td>{{ b.rut || '-' }}</td>
+            <td>{{ b.nombre || '-' }}</td>
+            <td>{{ b.marca || '-' }}</td>
+            <td>{{ b.modelo || '-' }}</td>
+            <td>{{ b.color || '-' }}</td>
+            <td>{{ b.estacionamiento || '-' }}</td>
+            <td>{{ b.fechaRegistro || '-' }}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <ng-template #sinDatos>
+        <div class="alert alert-info mt-3">No hay bicicletas registradas.</div>
+      </ng-template>
+    </div>
+  </div>
+</div>

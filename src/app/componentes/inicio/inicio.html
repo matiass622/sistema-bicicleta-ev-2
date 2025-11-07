@@ -1,0 +1,72 @@
+<div class="container mt-5">
+  <h1 class="text-center mb-4">Bienvenido al sistema de registro de bicicletas del CFT</h1>
+  <p class="text-center text-muted mb-5">Selecciona la acción que deseas realizar</p>
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <!-- Buscar Estudiante -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Buscar Estudiante</h5>
+          <p class="card-text text-muted">Ingresa un RUT para ver los datos del estudiante.</p>
+          <a routerLink="/buscar-por-rut" class="btn btn-primary mt-auto">Ir</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Buscar Bicicletas -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Buscar Bicicletas</h5>
+          <p class="card-text text-muted">Ver las bicicletas asociadas a un estudiante.</p>
+          <a routerLink="/buscar-bicicleta-por-rut" class="btn btn-success mt-auto">Ir</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Listado de Estudiantes -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Listado de Estudiantes</h5>
+          <p class="card-text text-muted">Ver todos los estudiantes registrados.</p>
+          <a routerLink="/estudiante-listar" class="btn btn-warning mt-auto text-dark">Ir</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Registrar Estudiante (la que quieres) -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Registrar Estudiante</h5>
+          <p class="card-text text-muted">Crea un estudiante nuevo para poder asociarle bicicletas.</p>
+          <a routerLink="/estudiante-crear" class="btn btn-info mt-auto text-white">Ir</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Registrar Bicicleta -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Registrar Bicicleta</h5>
+          <p class="card-text text-muted">Agrega una bicicleta al sistema.</p>
+          <a routerLink="/bicicleta/registrar" class="btn btn-secondary mt-auto text-white">Ir</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Listar Bicicletas -->
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 text-center">
+        <div class="card-body d-flex flex-column justify-content-center align-items-center">
+          <h5 class="card-title">Listado de Bicicletas</h5>
+          <p class="card-text text-muted">Revisa todas las bicicletas registradas.</p>
+          <a routerLink="/bicicleta/listar" class="btn btn-dark mt-auto">Ir</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

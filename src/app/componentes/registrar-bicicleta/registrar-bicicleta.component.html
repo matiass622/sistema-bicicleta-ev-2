@@ -1,0 +1,46 @@
+<div class="container mt-4">
+  <div class="card">
+    <div class="card-body">
+      <h2>Registrar bicicleta</h2>
+
+      <form (ngSubmit)="onSubmit()">
+        <div class="mb-3">
+          <label class="form-label">RUT</label>
+          <input type="text" class="form-control" [(ngModel)]="form.rut" name="rut" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Marca</label>
+          <input type="text" class="form-control" [(ngModel)]="form.marca" name="marca" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Modelo</label>
+          <input type="text" class="form-control" [(ngModel)]="form.modelo" name="modelo" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Color</label>
+          <input type="text" class="form-control" [(ngModel)]="form.color" name="color" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Estacionamiento</label>
+         <select class="form-select" [(ngModel)]="form.estacionamiento" name="estacionamiento" required>
+         <option value="">Seleccione...</option>
+         <option value="A1">A1</option>
+          <option value="A2">A2</option>
+         <option value="A3">A3</option>
+        </select>
+
+        </div>
+
+        <button class="btn btn-primary" type="submit">Registrar</button>
+      </form>
+
+      <div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+      <div *ngIf="mensaje" class="alert alert-success">{{ mensaje }}</div>
+
+    </div>
+  </div>
+</div>
